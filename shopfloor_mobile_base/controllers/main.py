@@ -32,6 +32,10 @@ class ShopfloorMobileAppMixin:
         return {
             "app_info": app_info,
             "get_version": get_version,
+            # The import map is built from the app, see `app_shell_core`
+            "importmap": shopfloor_app.make_app_importmap(),
+            # Versioned routes for classic scripts and stylesheets
+            "static_route": shopfloor_app.get_app_static_url,
         }
 
     def _make_app_info(self, shopfloor_app, demo=False):
