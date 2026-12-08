@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2023-09-20 17:48+0000\n"
+"PO-Revision-Date: 2026-12-08 13:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.17\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: shopfloor_mobile_base
 #: model_terms:ir.ui.view,arch_db:shopfloor_mobile_base.shopfloor_app_main
@@ -27,7 +27,7 @@ msgid ""
 msgstr ""
 "<strong>\n"
 "          WMS non funziona correttamente con JavaScript disabilitato.\n"
-"          Abilitarlo per cntinuare.\n"
+"          Abilitarlo per continuare.\n"
 "        </strong>"
 
 #. module: shopfloor_mobile_base
